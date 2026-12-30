@@ -241,6 +241,18 @@ A learning repository documenting my journey through Java programming and backen
   <img src="https://komarev.com/ghpvc/?username=manish5423&label=Profile%20Views&color=7C3AED&style=flat-square" />
 </p>
 
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/manish5423/manish5423/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/manish5423/manish5423/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake"
+      src="https://raw.githubusercontent.com/manish5423/manish5423/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
+
 <!-- ================= ANIMATED FOOTER ================= -->
 
 <p align="center">
