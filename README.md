@@ -1,192 +1,254 @@
-# 👋 Hey, I'm Manish Saini!
+<!-- ================= ANIMATED HEADER ================= -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=9B8CFF&center=true&vCenter=true&width=750&lines=AI%2FML+Enthusiast+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%92%BB;Generative+AI+Explorer+%F0%9F%A7%A0;Building+Projects%2C+Learning+Every+Day+%F0%9F%9A%80" alt="Typing SVG" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090F,50:312E81,100:7C3AED&text=MANISH%20SAINI&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=AI%2FML%20%7C%20FULL%20STACK%20%7C%20GENERATIVE%20AI&descSize=17&descAlignY=60" />
+</p>
+
+<!-- ================= TYPING ANIMATION ================= -->
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=900&color=A78BFA&center=true&vCenter=true&width=850&height=60&lines=Building+Intelligent+Applications+%F0%9F%A4%96;Exploring+Artificial+Intelligence+%F0%9F%A7%A0;Developing+Full+Stack+Applications+%F0%9F%92%BB;Learning+%2B+Building+%2B+Innovating+%F0%9F%9A%80" alt="Typing Animation" />
 </p>
 
 <p align="center">
   <a href="https://github.com/manish5423">
-    <img src="https://img.shields.io/badge/GitHub-manish5423-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Manish%20Saini-181717?style=for-the-badge&logo=github" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-AI%2FML%20%26%20GenAI-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-00C853?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Domain-AI%20%26%20ML-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Focus-Generative%20AI-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Mindset-Continuous%20Learning-059669?style=for-the-badge" />
 </p>
 
 ---
 
-## 🧑‍💻 About Me
+<!-- ================= ABOUT ME ================= -->
 
-Hello! I'm **Manish Saini**, a B.Tech Computer Science Engineering student specializing in AI/ML.
+<h2 align="center">👨‍💻 ABOUT ME</h2>
 
-I'm passionate about exploring the intersection of Artificial Intelligence, Machine Learning, and Software Development.
+<img align="right" width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-I believe in learning by building real-world projects, experimenting with new technologies, and continuously improving my problem-solving skills.
+Hello! I'm **Manish Saini**, a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning at GLA University.
 
-- 🎓 B.Tech CSE (AI/ML) Student at GLA University.
-- 🤖 Exploring Machine Learning, Deep Learning and Generative AI.
-- 💻 Learning Full Stack Web Development.
-- 🧠 Practicing Data Structures & Algorithms using C++.
-- 🚀 Building practical projects and experimenting with new ideas.
-- 🌱 Currently exploring LLMs, AI applications and modern development tools.
-- 🎯 Goal: Become a skilled AI/ML and Software Engineer.
+I'm passionate about building intelligent applications, exploring modern software engineering practices, and understanding how AI can solve real-world problems.
 
-**My philosophy:** Learn → Build → Break → Debug → Improve → Repeat.
+I enjoy working across the development lifecycle — from writing code and training ML models to developing backend services and building user-facing applications.
 
----
+**My interests include:**
 
-## 🛠️ Tech Stack & Tools
+- Artificial Intelligence & Machine Learning
+- Deep Learning and Neural Networks
+- Generative AI, LLMs and RAG
+- Full Stack Web Development
+- Data Structures & Algorithms
+- Blockchain and Cloud Computing
 
-### Programming Languages
+<br clear="right"/>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,java,js,html,css,sql" />
-</p>
-
-### AI / Machine Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow,pytorch" />
-</p>
-
-- Machine Learning
-- Deep Learning fundamentals
-- Data Preprocessing
-- Feature Engineering
-- Model Evaluation
-- Generative AI and LLM fundamentals
-- Prompt Engineering
-
-### Web Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,flask,fastapi" />
-</p>
-
-- Frontend Development
-- Backend Development
-- REST APIs
-- Responsive Web Design
-
-### Databases & Developer Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,linux,azure,docker" />
+<p align="center">
+  <i>"Don't just learn technology. Understand it, experiment with it, and build something meaningful."</i>
 </p>
 
 ---
 
-## 🚀 Featured Projects
+<!-- ================= TECH STACK ================= -->
 
-Here are some of the projects I've worked on and explored.
+<h2 align="center">⚙️ TECHNOLOGY STACK</h2>
 
-### 1. 🔐 AI-Powered Phishing URL Detector
+<h3 align="center">Programming Languages</h3>
 
-An AI/ML-powered web application designed to identify potentially malicious and phishing URLs.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,js&theme=dark" />
+</p>
 
-**Technologies:** Python, Flask, Scikit-learn, Pandas, Random Forest, HTML, CSS, JavaScript.
+<h3 align="center">AI / Machine Learning & Data Science</h3>
 
-**Key Features:**
-- Detects potentially malicious URLs.
-- Uses a Machine Learning classification model.
-- Provides risk classifications: Safe, Suspicious and Malicious.
-- Displays detection reasons and risk information.
-- Frontend and backend deployed separately.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,sklearn,numpy,pandas&theme=dark" />
+</p>
 
-### 2. 📚 StoryVerse AI
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine%20Learning-Model%20Development-8B5CF6?style=flat-square" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-Neural%20Networks-6366F1?style=flat-square" />
+  <img src="https://img.shields.io/badge/Generative%20AI-LLMs-0EA5E9?style=flat-square" />
+  <img src="https://img.shields.io/badge/Data%20Science-EDA-10B981?style=flat-square" />
+</p>
 
-An AI-powered application concept combining personalized children's storytelling with PDF-based learning.
+<h3 align="center">Frontend Development</h3>
 
-**Technologies:** React, Vite, Python, FastAPI, SQLite, SQLAlchemy, Generative AI.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark" />
+</p>
 
-**Key Features:**
+<h3 align="center">Backend Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,flask,fastapi&theme=dark" />
+</p>
+
+<h3 align="center">Databases, Cloud & Developer Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,linux,azure,docker&theme=dark" />
+</p>
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<p align="center">
+  <i>Learning by building. Turning ideas into working applications.</i>
+</p>
+
+### 🔐 01. AI-Powered Phishing URL Detector
+
+**Domain:** Artificial Intelligence | Cybersecurity | Machine Learning
+
+An ML-powered web application designed to identify potentially malicious URLs and help users understand phishing risks.
+
+**Tech Stack:**
+
+`Python` `Flask` `Random Forest` `Scikit-learn` `Pandas` `HTML` `CSS` `JavaScript`
+
+**Highlights:**
+- ML-based phishing URL classification.
+- Safe, Suspicious and Malicious risk categories.
+- Risk scoring and detection explanations.
+- Separate frontend and backend deployment.
+
+### 📚 02. StoryVerse AI
+
+**Domain:** Generative AI | Full Stack Development | EdTech
+
+An AI-powered application combining personalized children's storytelling with PDF-based learning assistance.
+
+**Tech Stack:**
+
+`React` `Vite` `Python` `FastAPI` `SQLite` `SQLAlchemy` `GenAI`
+
+**Highlights:**
 - Personalized children's story generation.
-- Stories based on names, interests and preferences.
-- PDF-based learning assistance.
-- Document-based question answering.
-- Study notes and quiz generation.
+- Story customization based on age and interests.
+- PDF-based learning assistant.
+- Document question answering.
+- AI-generated study notes and quizzes.
 
-### 3. 🏗️ Construction Cost Prediction
+### 🏗️ 03. Construction Cost Prediction
 
-A Machine Learning project focused on predicting construction costs using building permit data.
+**Domain:** Machine Learning | Data Science | Predictive Analytics
 
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib.
+A predictive ML project using building permit datasets to explore construction cost estimation.
 
-**Learning Areas:**
-- Data cleaning and preprocessing.
+**Tech Stack:**
+
+`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib`
+
+**Highlights:**
+- Dataset cleaning and preprocessing.
 - Exploratory Data Analysis.
 - Feature engineering.
 - Regression modelling.
-- Model evaluation.
+- Model performance evaluation.
 
-### 4. 💻 Java Backend Learning
+### ☕ 04. Java Backend Learning
 
-A continuous learning repository where I explore Java backend development and core programming concepts.
+**Domain:** Backend Development | Core Java | OOP
 
-**Focus Areas:**
-- Core Java
-- Object-Oriented Programming
-- Exception Handling
-- Functional Interfaces
-- Lambda Expressions
-- Backend development fundamentals
+A learning repository documenting my journey through Java programming and backend development fundamentals.
 
----
-
-## 📖 Currently Learning
-
-| Domain | Learning Focus |
-|---|---|
-| AI / ML | Machine Learning and model evaluation |
-| Deep Learning | Neural Networks, CNNs and fundamentals |
-| Generative AI | LLMs, Prompt Engineering and RAG |
-| Web Development | React and Backend Development |
-| DSA | C++ and Problem Solving |
-| Cloud | Microsoft Azure |
-| Blockchain | Blockchain Fundamentals |
+**Topics:**
+- Object-Oriented Programming.
+- Exception Handling.
+- Functional Interfaces.
+- Lambda Expressions.
+- Java backend fundamentals.
 
 ---
 
-## 📊 GitHub Analytics
+<!-- ================= LEARNING JOURNEY ================= -->
+
+<h2 align="center">📚 CURRENT LEARNING JOURNEY</h2>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=manish5423&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manish5423&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://img.shields.io/badge/01-DSA%20with%20C%2B%2B-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/02-Full%20Stack%20Development-7C3AED?style=for-the-badge" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=manish5423&theme=tokyonight&hide_border=true" />
+  <img src="https://img.shields.io/badge/03-Deep%20Learning-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/04-GenAI%20%26%20LLMs-059669?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/05-Cloud%20%26%20Azure-0284C7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/06-Blockchain-9333EA?style=for-the-badge" />
 </p>
 
 ---
 
-## 🎯 My Goals
+<!-- ================= GITHUB ANALYTICS ================= -->
 
-- Build meaningful AI-powered applications.
-- Strengthen my DSA and problem-solving skills.
-- Develop end-to-end Full Stack projects.
-- Explore advanced Machine Learning and LLM applications.
-- Contribute to open-source projects.
-- Gain practical industry experience through internships.
-- Continuously improve as a software developer.
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=manish5423&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manish5423&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=manish5423&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=manish5423&theme=tokyo-night&hide_border=true&area=true" />
+</p>
 
 ---
 
-## 🤝 Let's Connect
+<!-- ================= GOALS ================= -->
 
-I'm always interested in learning, collaborating, discussing technology and building interesting projects.
+<h2 align="center">🎯 PROFESSIONAL GOALS</h2>
+
+| Area | Objective |
+|:---|:---|
+| Software Engineering | Strengthen DSA and problem-solving |
+| AI / ML | Develop practical intelligent applications |
+| Generative AI | Explore LLMs, RAG and AI-powered systems |
+| Full Stack | Build complete end-to-end applications |
+| Open Source | Start contributing to community projects |
+| Career | Prepare for software engineering internships |
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+<h2 align="center">🤝 LET'S CONNECT</h2>
+
+<p align="center">
+  I'm always open to connecting with developers, learning from experienced engineers, collaborating on interesting projects, and exploring new technologies.
+</p>
 
 <p align="center">
   <a href="https://github.com/manish5423">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <!-- Add your LinkedIn URL here -->
-  <!-- Add your portfolio URL here -->
+  <!-- Add your verified LinkedIn profile URL here -->
+  <!-- Add your portfolio website URL here -->
 </p>
 
 <p align="center">
-  <b>Thanks for visiting my profile!</b>
+  <img src="https://komarev.com/ghpvc/?username=manish5423&label=Profile%20Views&color=7C3AED&style=flat-square" />
+</p>
+
+<!-- ================= ANIMATED FOOTER ================= -->
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:09090F&height=120&section=footer&animation=twinkling" />
+</p>
+
+<p align="center">
+  <b>Thanks for visiting my GitHub profile!</b>
   <br/>
-  ⭐ If you find something interesting, feel free to explore my repositories.
-  <br/><br/>
-  <i>"Great things are built one line of code at a time."</i> 💜
+  <i>Build with curiosity. Learn with consistency. Grow with every commit. 🚀</i>
 </p>
